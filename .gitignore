@@ -1,25 +1,27 @@
+
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
 
-# Data
+# Data files
 data/raw/*
 data/interim/*
 data/processed/*
 data/external/*
 
-# Exceptions
+# Keep data directory placeholders
 !data/raw/.gitkeep
 !data/interim/.gitkeep
 !data/processed/.gitkeep
@@ -28,10 +30,11 @@ data/external/*
 # IDE
 .vscode/
 
-# OS
+# Operating system
 .DS_Store
 Thumbs.db
 
 # Testing
 .pytest_cache/
 .coverage
+htmlcov/
